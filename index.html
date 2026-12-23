@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хоркина Варвара Андреевна — 251-361 — Лабораторная 10</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="header-content">
+        <img class="university-logo" src="assets/mospolytech-logo-white.svg" width="240" height="60" alt="Московский Политех">
+        <div>
+            <p class="eyebrow">Лабораторная работа № 10</p>
+            <h1>Анализ текста</h1>
+            <p class="author">Хоркина Варвара Андреевна · Группа 251-361</p>
+        </div>
+    </div>
+</header>
+<main>
+    <section class="panel" aria-labelledby="input-heading">
+        <h2 id="input-heading">Введите текст</h2>
+        <p>Подсчёт букв, цифр, знаков препинания и повторений слов. Поддерживаются русский и английский языки.</p>
+        <form action="result.php" method="post" accept-charset="UTF-8">
+            <label for="data">Текст для анализа</label>
+            <textarea id="data" name="data" rows="12" placeholder="Например: Привет, мир! Привет, PHP 123."></textarea>
+            <p class="hint">До 50000 символов. Регистр слов не учитывается. Пробелы и переносы строк входят в количество символов.</p>
+            <button class="button" type="submit">Анализировать</button>
+        </form>
+    </section>
+    <section class="panel" aria-labelledby="details-heading">
+        <h2 id="details-heading">Что будет в результате</h2>
+        <p>Исходный текст, общие показатели и две таблицы: повторения символов и слова в алфавитном порядке.</p>
+        <p class="hint">Словом считается последовательность букв и цифр. Знаки препинания, включая дефис и апостроф, разделяют слова.</p>
+    </section>
+</main>
+<footer class="site-footer"><p>Лабораторная № 10 · Строки PHP · UTF-8</p></footer>
+</body>
+</html>

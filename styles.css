@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding-bottom: 110px; background: #f1f1f1; color: #000; font: 16px/1.5 Arial, sans-serif; }
+.site-header { padding: 32px 24px; background: #79113f; color: #fff8df; }
+.header-content { display: flex; align-items: center; gap: 40px; max-width: 1060px; margin: 0 auto; }
+.university-logo { display: block; width: 240px; height: auto; flex-shrink: 0; }
+.eyebrow { margin: 0 0 8px; font-size: 14px; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; line-height: 1.2; }
+h1 { margin: 0 0 12px; font-size: 36px; font-weight: 400; }
+h2 { margin: 0 0 18px; font-size: 26px; }
+.author { margin: 0; font-size: 14px; }
+main { width: calc(100% - 40px); max-width: 1060px; margin: 28px auto; }
+.panel { min-width: 0; margin-bottom: 24px; padding: 28px; border: 1px solid #ccc; border-radius: 10px; }
+label { display: block; margin-bottom: 10px; font-weight: 600; }
+textarea { display: block; width: 100%; min-height: 240px; padding: 16px; resize: vertical; border: 1px solid #79113f; border-radius: 6px; background: #fff8df; color: #000; font: 16px/1.5 Arial, sans-serif; }
+.button { display: inline-block; min-height: 46px; padding: 11px 24px; border: 1px solid #79113f; border-radius: 6px; background: #79113f; color: #fff8df; font: 600 16px/1.5 Arial, sans-serif; text-decoration: none; cursor: pointer; }
+.button:hover { background: #590c2e; }
+:focus-visible { outline: 3px solid #a43864; outline-offset: 3px; }
+.hint { margin: 14px 0 20px; font-size: 14px; }
+.src_text { padding: 18px; background: #fff8df; color: #79113f; font-style: italic; white-space: pre-wrap; overflow-wrap: anywhere; }
+.src_error { color: #79113f; }
+.frequency-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+caption { padding-bottom: 12px; text-align: left; font-size: 14px; }
+th, td { padding: 10px 14px; border: 1px solid #000; text-align: left; overflow-wrap: anywhere; }
+thead th { background: #e2e2e2; }
+.summary-table th:first-child { width: 75%; }
+.summary-table tbody th { font-weight: 400; }
+th:last-child, td:last-child { text-align: right; }
+.symbol { white-space: pre-wrap; }
+.site-footer { position: fixed; right: 0; bottom: 0; left: 0; z-index: 10; padding: 16px 24px; background: #79113f; color: #fff8df; }
+.site-footer p { max-width: 1060px; margin: 0 auto; }
+@media (max-width: 760px) {
+    .header-content { align-items: flex-start; flex-direction: column; gap: 22px; }
+    .university-logo { width: 210px; }
+    .frequency-grid { grid-template-columns: 1fr; gap: 0; }
+    h1 { font-size: 30px; }
+}
+@media (max-width: 480px) {
+    main { width: calc(100% - 24px); }
+    .site-header { padding: 24px 18px; }
+    .panel { padding: 18px; }
+    th, td { padding: 8px; }
+    .site-footer { padding: 14px 18px; font-size: 14px; }
+}
