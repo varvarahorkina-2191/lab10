@@ -6,8 +6,10 @@ $error = '';
 
 if (!isset($_POST['data']) || $_POST['data'] === '') {
     $error = 'Нет текста для анализа';
+    
 } elseif (!is_string($_POST['data'])) {
     $error = 'Передайте текст через форму.';
+    
 } elseif (strlen($_POST['data']) > 2000000) {
     $error = 'Для одного анализа введите не больше 50000 символов.';
 } else {
