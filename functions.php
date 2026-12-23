@@ -1,5 +1,5 @@
 <?php
-// Удаляем различия между Windows и Unix в записи переноса строки.
+
 function prepareText($text) {
     if (!is_string($text) || preg_match('//u', $text) !== 1) {
         throw new Exception('Текст должен быть в кодировке UTF-8.');
@@ -14,7 +14,6 @@ function lowerText($text) {
     return lowerTextFallback($text);
 }
 
-// Запасной вариант для русского и английского без расширения mbstring.
 function lowerTextFallback($text) {
     $upper = preg_split('//u', 'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ', -1, PREG_SPLIT_NO_EMPTY);
     $lower = preg_split('//u', 'абвгдеёжзийклмнопрстуфхцчшщъыьэюя', -1, PREG_SPLIT_NO_EMPTY);
